@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonterra Biogreen — Agricultura CON-CIENCIA</title>
+<meta name="description" content="Bonterra Biogreen: biofertilizantes y bioinsumos para el agro. Demo del asistente de WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="logo.png">
+<style>
+  :root{--verde:#00A827;--naranja:#D27331;--suave:#E9F7EC;--texto:#1d2a20;--gris:#5b6b60}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--texto);line-height:1.6;background:#fff}
+  .demo{background:var(--naranja);color:#fff;text-align:center;font-size:14px;padding:10px 16px}
+  .demo strong{font-weight:700}
+  .demo button{margin-left:8px;background:#fff;color:var(--naranja);border:0;border-radius:999px;padding:5px 14px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+  header.top{display:flex;align-items:center;gap:14px;max-width:1040px;margin:0 auto;padding:18px 20px}
+  header.top img{width:64px;height:64px;border-radius:12px;object-fit:contain}
+  header.top .marca{font-weight:800;font-size:20px;letter-spacing:.2px}
+  header.top .lema{font-size:13px;color:var(--gris)}
+  .hero{background:linear-gradient(135deg,var(--suave),#fff 70%);padding:56px 20px}
+  .wrap{max-width:1040px;margin:0 auto}
+  .hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px;color:var(--verde)}
+  .hero p{max-width:620px;font-size:18px;color:#2f3f33;margin:0 0 24px}
+  .btn{display:inline-block;background:var(--verde);color:#fff;border:0;border-radius:12px;padding:14px 24px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none}
+  .btn:hover{filter:brightness(.94)}
+  section{padding:48px 20px}
+  h2{font-size:26px;margin:0 0 18px;color:var(--verde)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{border:1px solid #E1ECE3;border-radius:14px;padding:20px;background:#fff}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--gris);font-size:15px}
+  .prueba{background:var(--suave)}
+  .prueba ul{margin:8px 0 0;padding-left:20px;color:#2f3f33}
+  .ubic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px;align-items:center}
+  .ubic img{width:100%;height:auto;border-radius:16px;border:1px solid #E1ECE3}
+  .ubic .dir{font-size:20px;font-weight:700;margin:0 0 6px}
+  @media(max-width:760px){.ubic{grid-template-columns:1fr}.hero{padding:36px 20px}}
+  footer{background:#12301b;color:#d6e6d9;padding:28px 20px;font-size:14px}
+  footer a{color:#fff}
+  footer .fila{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<div class="demo">
+  <strong>Esta es una demo</strong> del asistente de WhatsApp de Bonterra. Pruébalo preguntando por tu cultivo.
+  <button type="button" onclick="window.bonterraAgent && window.bonterraAgent.open()">Abrir el chat</button>
+</div>
+
+<header class="top">
+  <img src="logo.png" alt="Bonterra">
+  <div>
+    <div class="marca">Bonterra Biogreen</div>
+    <div class="lema">Agricultura CON-CIENCIA</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Biofertilizantes y bioinsumos para tu cultivo</h1>
+    <p>Cuéntale al asistente qué estás sembrando y en qué etapa está. Te recomienda el producto, te muestra resultados y cotiza tu pedido.</p>
+    <button class="btn" type="button" onclick="window.bonterraAgent && window.bonterraAgent.open()">Hablar con el asistente</button>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Qué puedes hacer en esta demo</h2>
+    <div class="cols">
+      <div class="card"><h3>Elegir producto por cultivo</h3><p>Dile qué siembras y en qué etapa está, y te orienta con la línea Bonterra.</p></div>
+      <div class="card"><h3>Ver resultados y cartillas</h3><p>Fotos de resultados por cultivo y las cartillas de precios y de dosis por producto.</p></div>
+      <div class="card"><h3>Cotizar y pedir</h3><p>Precios por presentación y, si el pedido es pequeño, lo registra con su link de pago.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prueba">
+  <div class="wrap">
+    <h2>Ideas para probar</h2>
+    <ul>
+      <li>«Tengo paltos en cuajado, ¿qué me recomiendas?»</li>
+      <li>«¿Cuánto cuesta el Xtract Supreme de 400 g?»</li>
+      <li>«Muéstrame la cartilla de dosis del Xtract Supreme.»</li>
+      <li>«Quiero comprar un Xtract Supreme de 200 g.»</li>
+    </ul>
+    <p style="margin:14px 0 0;color:var(--gris);font-size:14px">Las dosis son referenciales: el equipo agrónomo de Bonterra las confirma según tu cultivo.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap ubic">
+    <div>
+      <h2>Dónde estamos</h2>
+      <p class="dir">Urb. El Valle A37, Samegua, Moquegua</p>
+      <p style="color:var(--gris);margin:0">Tienda y almacén de Bonterra Biogreen.</p>
+    </div>
+    <img src="ubicacion-el-valle.png" alt="Fachada de la tienda de Bonterra en Urb. El Valle A37, Samegua, Moquegua" loading="lazy">
+  </div>
+</section>
+
+<footer>
+  <div class="fila">
+    <div>Bonterra Biogreen S.A.C. · RUC 20609954427</div>
+    <div><a href="politica-privacidad.html">Política de privacidad</a> · Demo del asistente por <a href="https://ijvagency.com/" target="_blank" rel="noopener">IJV</a></div>
+  </div>
+</footer>
+
+<script>window.bonterraAgentConfig = {};</script>
+<script src="widget/agent.js" defer></script>
+</body>
+</html>
