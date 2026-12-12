@@ -160,6 +160,8 @@
       if (duranteCobro && uso !== 'cartilla_pagos') return;
       var clave = buscarEnDic(p.clave, NORM_DATA.cultivos);
       var variante = buscarEnDic(p.variante, NORM_DATA.productos);
+      /* La cartilla de dosis es por producto y todas están cargadas con cultivo «general»: si el agente la pide sin cultivo (pasa), no se pierde. */
+      if (!clave && uso === 'cartilla_dosis' && variante) clave = 'general';
       var porFaceta = USOS_FACETA.indexOf(uso) !== -1;
       if (porFaceta && !clave) return;                                   /* sin cultivo reconocido no sale nada de otro cultivo */
       var faceta = buscarEnDic(p.faceta, NORM_DATA.etapas);
